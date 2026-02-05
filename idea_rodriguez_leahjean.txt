@@ -1,0 +1,1 @@
+As a student, I want AI to analyze my schedule and remind me of important events and conflicts, so that I can manage my time better and avoid missing deadlines.
